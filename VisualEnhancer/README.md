@@ -43,7 +43,7 @@ VisualEnhancer/
 2. Edit `loader.lua` and set your raw root:
 
 ```lua
-local BASE = "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/"
+local BASE = "https://raw.githubusercontent.com/emersonbburgess-sketch/Enchantments-Universal/main/VisualEnhancer/"
 ```
 
 3. Run in your executor:
